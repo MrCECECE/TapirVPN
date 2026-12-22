@@ -4,7 +4,7 @@
 # ping-type: proxy
 # check-url-via-proxy: https://cp.cloudflare.com/generate_204
 # profile-update-interval: 1
-# Merged: 2026-12-22 02:19 MSK
+# Merged: 2026-12-22 07:38 MSK
 
 vless://9f0ae76a-6afb-4ac4-b545-1a25f01d594e@u1.000000805.kdns.fr:443?type=xhttp&security=tls&fp=chrome&sni=u1.000000805.kdns.fr&path=/46asRZ6504vrn9Qs0vTgoOjjtzZc&host=u1.000000805.kdns.fr&mode=auto#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
 vless://9f0ae76a-6afb-4ac4-b545-1a25f01d594e@u6.000000805.kdns.fr:443?encryption=none&security=tls&sni=u6.000000805.kdns.fr&fp=chrome&alpn=h2&type=xhttp&host=u6.000000805.kdns.fr&path=%2FZDHKVKJ11njw4WRzm&mode=auto#.%F0%96%A5%94%20%DD%81%20%CB%96%D6%B4%F0%9F%9B%B8%E0%BC%84%CB%96%C2%B0.%20%7C%20%5BBL%5D
